@@ -1,0 +1,11 @@
+{
+  "name": "kr-flex-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KR Flex Printing - Android app (Capacitor wrapper of the web dashboard)",
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/core": "^9.2.1"
+  }
+}

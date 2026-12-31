@@ -1,0 +1,11 @@
+{
+  "appId": "com.krflex.portal",
+  "appName": "KR Flex",
+  "webDir": "www",
+  "server": {
+    "url": "https://krflexportal.netlify.app",
+    "cleartext": false,
+    "allowNavigation": ["krflexportal.netlify.app"]
+  },
+  "android": { "allowMixedContent": false }
+}
